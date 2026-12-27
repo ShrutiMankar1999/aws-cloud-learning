@@ -1,3 +1,4 @@
 print("successfully added")
 add images and files
-manage regions and mutiple features
+manage regions and mutiple featuresgi
+remove spaces
